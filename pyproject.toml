@@ -1,0 +1,18 @@
+[project]
+name = "akilli-quiz"
+version = "1.0.0"
+description = "Akilli Word Soru Cozum Asistani & Sinav Modu"
+requires-python = ">=3.9"
+dependencies = [
+    "flet",
+    "python-docx",
+    "google-genai",
+    "reportlab"
+]
+
+[tool.flet]
+org = "com.goktu.quiz"
+product = "Akilli Quiz"
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true

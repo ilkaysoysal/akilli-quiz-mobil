@@ -1,0 +1,4 @@
+flet
+python-docx
+google-genai
+reportlab
